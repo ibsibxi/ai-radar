@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T08:48:40.705Z",
-  "previousAt": "2026-12-10T17:35:13.226Z",
+  "generatedAt": "2026-12-12T02:03:54.817Z",
+  "previousAt": "2026-12-11T08:48:40.705Z",
   "stats": {
     "sourcesTotal": 12,
-    "sourcesOk": 12,
+    "sourcesOk": 11,
     "articleCount": 200,
-    "recent48h": 200,
+    "recent48h": 181,
     "githubCount": 12,
     "hfCount": 12,
-    "aiCount": 99
+    "aiCount": 115
   },
   "sources": [
     {
@@ -49,9 +49,9 @@
     {
       "id": "geekpark",
       "name": "极客公园",
-      "ok": true,
-      "count": 30,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "This operation was aborted"
     },
     {
       "id": "36kr",
@@ -78,14 +78,14 @@
       "id": "openai",
       "name": "OpenAI",
       "ok": true,
-      "count": 1457,
+      "count": 1459,
       "error": null
     },
     {
       "id": "hf",
       "name": "HuggingFace",
       "ok": true,
-      "count": 935,
+      "count": 937,
       "error": null
     },
     {
@@ -98,67 +98,1143 @@
   ],
   "news": [
     {
-      "title": "金刚光伏：签署1.59亿元高性能服务器销售合同",
-      "url": "https://www.36kr.com/newsflashes/4107576912643840",
+      "title": "成都国资通过参与基金投资DeepSeek",
+      "url": "https://www.36kr.com/newsflashes/4108561331439105",
       "source": "36氪",
       "sourceId": "36kr",
       "lang": "zh",
-      "publishedAt": "2026-12-11T08:43:18.000Z",
-      "ai": false
+      "publishedAt": "2026-12-12T02:00:39.000Z",
+      "ai": true
     },
     {
-      "title": "华正新材：拟50亿元投资建设高端电子基材及IC载板材料智能制造基地",
-      "url": "https://www.36kr.com/newsflashes/4107574356494082",
+      "title": "美股三大指数收盘涨跌不一，费城半导体指数大涨超4%",
+      "url": "https://www.36kr.com/newsflashes/4108589573064456",
       "source": "36氪",
       "sourceId": "36kr",
       "lang": "zh",
-      "publishedAt": "2026-12-11T08:40:42.000Z",
+      "publishedAt": "2026-12-12T01:53:26.000Z",
       "ai": false
     },
     {
-      "title": "Lucid在美召回逾2.7万辆汽车，前排乘客安全气囊或无法正常展开",
-      "url": "https://www.36kr.com/newsflashes/4107573891565063",
+      "title": "频频现身股东榜 股票型ETF成增量资金入市重要载体",
+      "url": "https://www.36kr.com/newsflashes/4108560315860736",
       "source": "36氪",
       "sourceId": "36kr",
       "lang": "zh",
-      "publishedAt": "2026-12-11T08:40:14.000Z",
+      "publishedAt": "2026-12-12T01:50:38.000Z",
       "ai": false
     },
     {
-      "title": "网约车调查显示近六成消费者优先选择特惠、拼车等，超七成人侧重选择自营平台打车",
-      "url": "https://www.ithome.com/1/040/554.htm",
+      "title": "小米 SU7&YU7 双车 OTA 1.20 全量推送，升级覆盖领航辅助、iPhone 数字钥匙等",
+      "url": "https://www.ithome.com/1/040/825.htm",
       "source": "IT之家",
       "sourceId": "ithome",
       "lang": "zh",
-      "publishedAt": "2026-12-11T08:30:58.000Z",
+      "publishedAt": "2026-12-12T01:50:29.000Z",
       "ai": false
     },
     {
-      "title": "瑞银上调美联储2027年利率预测，预计1月和3月各加息25个基点",
-      "url": "https://www.36kr.com/newsflashes/4107561971992069",
+      "title": "OpenAI据悉计划最早于2027年初IPO",
+      "url": "https://www.36kr.com/newsflashes/4108586340206344",
       "source": "36氪",
       "sourceId": "36kr",
       "lang": "zh",
-      "publishedAt": "2026-12-11T08:28:06.000Z",
-      "ai": false
+      "publishedAt": "2026-12-12T01:50:09.000Z",
+      "ai": true
     },
     {
-      "title": "三上真司 Unbound 开发：动作解谜冒险游戏《露芙娜：隐光夜曲》2027 年发行",
-      "url": "https://www.ithome.com/1/040/536.htm",
+      "title": "10 天内第三场：英伟达黄仁勋再赴国会，多名议员要求其再次辞职",
+      "url": "https://www.ithome.com/1/040/824.htm",
       "source": "IT之家",
       "sourceId": "ithome",
       "lang": "zh",
-      "publishedAt": "2026-12-11T08:26:11.000Z",
-      "ai": false
+      "publishedAt": "2026-12-12T01:47:28.000Z",
+      "ai": true
     },
     {
-      "title": "国际油价跌幅扩大至5%",
-      "url": "https://www.36kr.com/newsflashes/4107559058228743",
+      "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍",
+      "url": "https://www.36kr.com/newsflashes/4108558923007491",
       "source": "36氪",
       "sourceId": "36kr",
       "lang": "zh",
-      "publishedAt": "2026-12-11T08:25:08.000Z",
+      "publishedAt": "2026-12-12T01:40:13.000Z",
+      "ai": true
+    },
+    {
+      "title": "三星云办公系统被“跳板”攻击，数千份内部 Office 文件疑遭泄露",
+      "url": "https://www.ithome.com/1/040/823.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:38:48.000Z",
       "ai": false
+    },
+    {
+      "title": "港股IPO募资额有望创近五年新高 “A+H”上市公司进一步扩容",
+      "url": "https://www.36kr.com/newsflashes/4108557474137607",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:30:46.000Z",
+      "ai": false
+    },
+    {
+      "title": "价值约 24 亿美元：Anthropic 联合创始人宣布向近 2000 万美国儿童赠股",
+      "url": "https://www.ithome.com/1/040/821.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:30:06.000Z",
+      "ai": true
+    },
+    {
+      "title": "厦门翔安国际机场已具备投用条件，计划明年 1 月 21 日投入运营",
+      "url": "https://www.ithome.com/1/040/820.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:26:15.000Z",
+      "ai": false
+    },
+    {
+      "title": "Biology · Left to Solve",
+      "url": "https://lefttosolve.com/biology",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-12T01:22:24.000Z",
+      "ai": false,
+      "titleZh": "生物学 · 待解决问题"
+    },
+    {
+      "title": "多家PCB设备行业公司称下半年订单量普遍好于上半年 部分订单已排产至2027年底",
+      "url": "https://www.36kr.com/newsflashes/4108556371117832",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:19:40.000Z",
+      "ai": false
+    },
+    {
+      "title": "抖音持续打击治理色情低俗内容：今年累计配合有关部门抓获 214 人，月均处置 38.2 万条违规信息",
+      "url": "https://www.ithome.com/1/040/819.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:18:50.000Z",
+      "ai": false
+    },
+    {
+      "title": "在与医疗无关的对话中，ChatGPT 识别用户中风前兆并成功预警",
+      "url": "https://www.ithome.com/1/040/818.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:16:04.000Z",
+      "ai": true
+    },
+    {
+      "title": "部分用户反馈 Microsoft 365 Office 反复自动退出账号，微软尚未回应",
+      "url": "https://www.ithome.com/1/040/817.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:15:23.000Z",
+      "ai": false
+    },
+    {
+      "title": "纳斯达克：Anthropic、通用汽车、希尔顿、金佰利、Medline获纳入纳斯达克100指数",
+      "url": "https://www.36kr.com/newsflashes/4108546079459079",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:09:11.000Z",
+      "ai": true
+    },
+    {
+      "title": "Pesto – free, open-source desktop client for Kubernetes",
+      "url": "https://pesto.pt/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-12T01:08:24.000Z",
+      "ai": false,
+      "titleZh": "Pesto – 免费的开源Kubernetes桌面客户端"
+    },
+    {
+      "title": "盖茨锐评黄仁勋复职风波：他很出色，但没他英伟达也能蓬勃发展",
+      "url": "https://www.ithome.com/1/040/815.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:08:11.000Z",
+      "ai": true
+    },
+    {
+      "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+      "url": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sourceId": "ifanr",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T01:00:13.000Z",
+      "ai": true
+    },
+    {
+      "title": "OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容",
+      "url": "https://www.ithome.com/1/040/814.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:55:32.000Z",
+      "ai": true
+    },
+    {
+      "title": "消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%",
+      "url": "https://www.ithome.com/1/040/813.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:49:18.000Z",
+      "ai": true
+    },
+    {
+      "title": "保时捷表态：不会人为限制产量，更不会借此提高售价",
+      "url": "https://www.ithome.com/1/040/811.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:33:04.000Z",
+      "ai": false
+    },
+    {
+      "title": "曝三星调控 Galaxy S27 系列手机定价：标准版不涨价、Ultra 涨幅低于 10%",
+      "url": "https://www.ithome.com/1/040/810.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:32:16.000Z",
+      "ai": false
+    },
+    {
+      "title": "京东首批全职骑手、快递小哥入住上海徐汇“服务者之家”：免费住宿、最多可节省 2 小时上班通勤时间",
+      "url": "https://www.ithome.com/1/040/809.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:28:43.000Z",
+      "ai": false
+    },
+    {
+      "title": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上 IPO 纪录",
+      "url": "https://www.ithome.com/1/040/808.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:25:18.000Z",
+      "ai": true
+    },
+    {
+      "title": "SpaceXSI 拟为美国密西西比州南海文市数据中心发电厂修建降噪围墙，以减少对周边居民影响",
+      "url": "https://www.ithome.com/1/040/807.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:20:28.000Z",
+      "ai": false
+    },
+    {
+      "title": "微软公布多款 Win11 全新壁纸，取代当前默认“Bloom”系列",
+      "url": "https://www.ithome.com/1/040/806.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:20:02.000Z",
+      "ai": false
+    },
+    {
+      "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "lang": "en",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "ai": true,
+      "titleZh": "Zoox联合创始人的最新项目是一款可变形的送货机器人"
+    },
+    {
+      "title": "三星 One UI 9.5 酝酿打通两款影像应用，滤镜创作拍摄一条龙",
+      "url": "https://www.ithome.com/1/040/805.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:07:26.000Z",
+      "ai": false
+    },
+    {
+      "title": "米其林标杆级夏季胎 Pilot Sport 4 S 迎来继任者，全新 S 6 将主打公路与赛道兼顾",
+      "url": "https://www.ithome.com/1/040/804.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T00:05:12.000Z",
+      "ai": false
+    },
+    {
+      "title": "奥斯卡导演操刀：“贾老板”汀布莱克纪录片在苹果 Apple TV 开播",
+      "url": "https://www.ithome.com/1/040/803.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:56:47.000Z",
+      "ai": false
+    },
+    {
+      "title": "联想旗下摩托罗拉新款 AI 耳机曝光：自带摄像头，预计 CES 2027 亮相",
+      "url": "https://www.ithome.com/1/040/802.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:56:07.000Z",
+      "ai": true
+    },
+    {
+      "title": "数学家陶哲轩警示：AI 重塑数学研究生态，必须改变培养学生的方式",
+      "url": "https://www.ithome.com/1/040/801.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:53:31.000Z",
+      "ai": true
+    },
+    {
+      "title": "英特尔酷睿 Ultra 9 4970K BFC 处理器跑分曝光，单核较 285K 高约 19.7%",
+      "url": "https://www.ithome.com/1/040/800.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:45:01.000Z",
+      "ai": false
+    },
+    {
+      "title": "开发者推出第三方同步应用 Galaxios，让 Galaxy Watch 7 及后续机型可与苹果 iPhone 配对",
+      "url": "https://www.ithome.com/1/040/799.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:38:04.000Z",
+      "ai": false
+    },
+    {
+      "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+      "url": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sourceId": "ifanr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:35:25.000Z",
+      "ai": true
+    },
+    {
+      "title": "IT早报 1212：OpenAI 发布 GPT-6.3Astra；闲鱼禁止境外大模型账号与 API 中转交易；《GTA6》获 TGA2026 年度游戏...",
+      "url": "https://www.ithome.com/1/040/798.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:32:35.000Z",
+      "ai": true
+    },
+    {
+      "title": "比尔 · 盖茨警告：网络攻击接连不断，AI 正让情况变得更糟",
+      "url": "https://www.ithome.com/1/040/797.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:31:50.000Z",
+      "ai": true
+    },
+    {
+      "title": "苹果四曲面版 iPhone 20 Pro 系列手机正面渲染图曝光，直观显示“近乎无边框”视觉效果",
+      "url": "https://www.ithome.com/1/040/796.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:29:24.000Z",
+      "ai": false
+    },
+    {
+      "title": "中国车市历史性一刻：纯电汽车过去 12 个月销量首超燃油车",
+      "url": "https://www.ithome.com/1/040/795.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:26:23.000Z",
+      "ai": false
+    },
+    {
+      "title": "苹果回应 iOS 27 AirPods 自定义均衡器“设计简单”：有意为之，尊重音乐创作者原始意图",
+      "url": "https://www.ithome.com/1/040/794.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:22:19.000Z",
+      "ai": false
+    },
+    {
+      "title": "曝英伟达为近期入职新员工追加股票奖励，补偿股价缩水",
+      "url": "https://www.ithome.com/1/040/793.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:21:34.000Z",
+      "ai": true
+    },
+    {
+      "title": "代码显示谷歌正为 Android 系统 Google 电话应用开发由 Nano Banana 驱动的个性化来电名片功能“Remix”",
+      "url": "https://www.ithome.com/1/040/792.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:13:25.000Z",
+      "ai": false
+    },
+    {
+      "title": "微软紧急修复 2 大高危漏洞，示警黑客攻击进入 AI 自动化时代",
+      "url": "https://www.ithome.com/1/040/791.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:10:49.000Z",
+      "ai": true
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T23:10:41.000Z",
+      "ai": false
+    },
+    {
+      "title": "受 AI 驱动网络攻击影响，美国马里兰州进入紧急状态",
+      "url": "https://www.ithome.com/1/040/790.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:06:01.000Z",
+      "ai": true
+    },
+    {
+      "title": "因不满 Rockstar 公司：评测者为《GTA 6》打出中评，致游戏 Metacritic 评分从 99 降至 98",
+      "url": "https://www.ithome.com/1/040/789.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T23:04:44.000Z",
+      "ai": false
+    },
+    {
+      "title": "谷歌 Android Auto Beta 版获推全新界面：引入 Material 3 Expressive 设计语言、支持浅色主题",
+      "url": "https://www.ithome.com/1/040/788.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T22:53:59.000Z",
+      "ai": false
+    },
+    {
+      "title": "OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解",
+      "url": "https://www.ithome.com/1/040/785.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T22:48:04.000Z",
+      "ai": true
+    },
+    {
+      "title": "B站公布“AI 大肥鱼”智能体账号治理公告：已处置约 400 万 + 评论、2 万个账号被禁言",
+      "url": "https://www.ithome.com/1/040/787.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T22:46:44.000Z",
+      "ai": true
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T22:46:00.000Z",
+      "ai": false,
+      "titleZh": "PostHog遭到了攻击，以及我们正在采取的应对措施"
+    },
+    {
+      "title": "Counterpoint：今年全球智能手机 SoC 出货量预计同比下降 20%，旗舰芯片均价涨约 20%",
+      "url": "https://www.ithome.com/1/040/786.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T22:18:02.000Z",
+      "ai": true
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T21:40:53.000Z",
+      "ai": false,
+      "titleZh": "检测科学论文中未报告的随机数生成"
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T21:32:56.000Z",
+      "ai": false,
+      "titleZh": "便携式 Markdown – PDF 的替代方案"
+    },
+    {
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T21:23:24.000Z",
+      "ai": false,
+      "titleZh": "更多人应该做的一件善事"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T21:12:51.000Z",
+      "ai": true,
+      "titleZh": "GPT-6.3 Astra 落后于 Claude Fable 5.2 1 分，但每项任务的成本低约 4 倍"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "lang": "en",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "ai": true,
+      "titleZh": "SpaceX 正在其数据中心周围建造一道 64 英尺高的墙。这能阻止投诉吗？"
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T20:17:24.000Z",
+      "ai": false,
+      "titleZh": "IBM 禁止讨论 HashiCorp 事件"
+    },
+    {
+      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+      "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T19:56:12.000Z",
+      "ai": false,
+      "titleZh": "设计容错工业网络：从惨痛教训中汲取经验"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "lang": "en",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "ai": true,
+      "titleZh": "隆重推出 GPT‑6.3 Astra"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T18:57:48.000Z",
+      "ai": true
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T18:53:40.000Z",
+      "ai": false,
+      "titleZh": "Jank将更名为ClojureNative"
+    },
+    {
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T18:23:01.000Z",
+      "ai": false,
+      "titleZh": "RISC-V ISA 手册被批准为 ISO/IEC 26791 国际标准"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T18:09:45.000Z",
+      "ai": false,
+      "titleZh": "据报道，披露14个Windows零日漏洞的研究人员MSNightmare已去世"
+    },
+    {
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T18:05:42.000Z",
+      "ai": false
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T17:42:32.000Z",
+      "ai": false,
+      "titleZh": "Lean很酷，但您听说过Dafny吗？"
+    },
+    {
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T17:36:09.000Z",
+      "ai": false,
+      "titleZh": "平方的秘密：为什么二次型在物理学中占主导地位？"
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T17:12:56.000Z",
+      "ai": false,
+      "titleZh": "大规模演化策略：超越强化学习的 LLM 微调"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T16:36:22.000Z",
+      "ai": true,
+      "titleZh": "Claude 怀疑我在移除自己拥有的 Kindle 书籍的 DRM，并自行关闭了"
+    },
+    {
+      "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
+      "url": "https://www.ithome.com/1/040/783.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T16:12:10.000Z",
+      "ai": false
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "lang": "en",
+      "publishedAt": "2026-12-11T16:10:27.000Z",
+      "ai": true,
+      "titleZh": "受SpaceX启发的热泵初创公司筹集3.2亿美元用于数据中心制冷"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "lang": "en",
+      "publishedAt": "2026-12-11T16:05:06.000Z",
+      "ai": true,
+      "titleZh": "性、毒品和安全审查：人工智能国有化的弊端"
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "lang": "en",
+      "publishedAt": "2026-12-11T15:59:27.000Z",
+      "ai": true,
+      "titleZh": "Jensen Huang 在国会又度过了糟糕的一天"
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "lang": "en",
+      "publishedAt": "2026-12-11T15:57:15.000Z",
+      "ai": true,
+      "titleZh": "向HN提问：有哪些学习人工智能的技术书籍？"
+    },
+    {
+      "title": "摩托罗拉首款带摄像头的耳夹式耳机曝光，让 AI 陪用户看世界",
+      "url": "https://www.ithome.com/1/040/782.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T15:38:06.000Z",
+      "ai": true
+    },
+    {
+      "title": "技嘉预热 Z990 Mini-ITX 主板：垂直 M.2 扩展子板，2027 年 1 月 5 日亮相",
+      "url": "https://www.ithome.com/1/040/781.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T15:31:08.000Z",
+      "ai": false
+    },
+    {
+      "title": "福特公布全新中型皮卡 Frontline：计划 2027 年亮相，材料成本比 Ranger 低两成",
+      "url": "https://www.ithome.com/1/040/780.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T15:22:19.000Z",
+      "ai": false
+    },
+    {
+      "title": "特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐",
+      "url": "https://www.ithome.com/1/040/779.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T15:19:33.000Z",
+      "ai": false
+    },
+    {
+      "title": "汇丰香港 App 鸿蒙版上架华为应用市场",
+      "url": "https://www.ithome.com/1/040/768.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T14:59:19.000Z",
+      "ai": false
+    },
+    {
+      "title": "高途教育：部分业务系统数据遭未授权获取，可能包括用户手机号等",
+      "url": "https://www.ithome.com/1/040/767.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T14:50:57.000Z",
+      "ai": false
+    },
+    {
+      "title": "腾讯云通报 HashiCorp 安全事件：Terraform Provider不受影响，但客户需立即轮换HCP Terraform凭据",
+      "url": "https://www.ithome.com/1/040/766.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T14:47:04.000Z",
+      "ai": false
+    },
+    {
+      "title": "能量奇点“洪荒 70”实现 19835 秒等离子体运行，打破日本 23 年纪录",
+      "url": "https://www.ithome.com/1/040/764.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T14:20:04.000Z",
+      "ai": false
+    },
+    {
+      "title": "我国牵头，全球首个法定数字货币 ISO 国际标准发布",
+      "url": "https://www.ithome.com/1/040/763.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T14:19:01.000Z",
+      "ai": false
+    },
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T14:12:47.000Z",
+      "ai": true
+    },
+    {
+      "title": "长城魏建军谈摩托车 13 年报废：老规则束缚市场影响国际竞争力，问题在危险骑行",
+      "url": "https://www.ithome.com/1/040/762.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:59:22.000Z",
+      "ai": false
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:53:48.000Z",
+      "ai": true
+    },
+    {
+      "title": "闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易",
+      "url": "https://www.ithome.com/1/040/761.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:42:02.000Z",
+      "ai": true
+    },
+    {
+      "title": "899 元铭瑄 MS-eSport B850M PRO WIFI6E 主板开售：10+2+1 相 55A 供电，三 M.2",
+      "url": "https://www.ithome.com/1/040/760.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:39:24.000Z",
+      "ai": false
+    },
+    {
+      "title": "vivo 声明：S70 系列新品发布会采用定向邀约制，未开放任何售票渠道",
+      "url": "https://www.ithome.com/1/040/759.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:32:47.000Z",
+      "ai": false
+    },
+    {
+      "title": "卢放因工作安排调整辞任岚图汽车董事长，蒋焘接任",
+      "url": "https://www.ithome.com/1/040/758.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:27:04.000Z",
+      "ai": false
+    },
+    {
+      "title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+      "url": "https://www.ithome.com/1/040/757.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:27:03.000Z",
+      "ai": true
+    },
+    {
+      "title": "iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩《王者荣耀》",
+      "url": "https://www.ithome.com/1/040/756.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:21:17.000Z",
+      "ai": false
+    },
+    {
+      "title": "羊年贺岁装帧册首次线上发行，支付宝上可预约",
+      "url": "https://www.leiphone.com/category/industrynews/dEwYMUs9gWDZEPry.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:19:00.000Z",
+      "ai": true
+    },
+    {
+      "title": "美国网络司令部内网遭入侵，五角大楼已下令隔离软件开发系统",
+      "url": "https://www.ithome.com/1/040/755.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:16:51.000Z",
+      "ai": false
+    },
+    {
+      "title": "美团民宿报告：约48万家民宿开在非遗美食200米生活圈内",
+      "url": "https://www.leiphone.com/category/industrynews/GpfobgykqeaIZg7R.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T13:07:00.000Z",
+      "ai": true
+    },
+    {
+      "title": "聚焦启源 Q05：长安汽车与宁德时代签署百万换电战略合作，联合打造换电大单品",
+      "url": "https://www.ithome.com/1/040/752.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:57:55.000Z",
+      "ai": false
+    },
+    {
+      "title": "高盛考虑将投行初级员工招聘规模削减至少10%，AI提升效率成重要因素",
+      "url": "https://www.36kr.com/newsflashes/4107825616668164",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:56:18.000Z",
+      "ai": true
+    },
+    {
+      "title": "热门中概股美股盘前普涨，理想汽车涨超5%",
+      "url": "https://www.36kr.com/newsflashes/4107823257782016",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:53:54.000Z",
+      "ai": false
+    },
+    {
+      "title": "市值约 3.1 亿元，宁德时代控股股东拟向上海交大“曾毓群教育基金”捐赠 150 万股 A 股",
+      "url": "https://www.ithome.com/1/040/751.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:53:42.000Z",
+      "ai": false
+    },
+    {
+      "title": "美股大型科技股盘前涨跌不一，Meta涨超1%",
+      "url": "https://www.36kr.com/newsflashes/4107818610231044",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:49:10.000Z",
+      "ai": false
+    },
+    {
+      "title": "雷鸟 iO+ AI 智能眼镜亮相：首发第四代彩色光学系统，全新空间景深",
+      "url": "https://www.ithome.com/1/040/750.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:48:07.000Z",
+      "ai": true
+    },
+    {
+      "title": "贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元",
+      "url": "https://www.ithome.com/1/040/749.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:46:52.000Z",
+      "ai": false
+    },
+    {
+      "title": "海康威视：终止分拆海康机器人至创业板上市",
+      "url": "https://www.36kr.com/newsflashes/4107811763488513",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:42:12.000Z",
+      "ai": false
+    },
+    {
+      "title": "智立方：拟定增募资不超12.35亿元，用于光通信与半导体封装测试装备制造基地等项目",
+      "url": "https://www.36kr.com/newsflashes/4107803546715906",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:33:51.000Z",
+      "ai": false
+    },
+    {
+      "title": "深交所：本周共对117起证券异常交易行为采取了自律监管措施",
+      "url": "https://www.36kr.com/newsflashes/4107801936496137",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:32:13.000Z",
+      "ai": false
+    },
+    {
+      "title": "中国证监会严肃查处晶华微财务造假案件",
+      "url": "https://www.36kr.com/newsflashes/4107796531906057",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:26:43.000Z",
+      "ai": false
+    },
+    {
+      "title": "中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统",
+      "url": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:22:00.000Z",
+      "ai": true
+    },
+    {
+      "title": "双欣材料：拟1.2亿元—2亿元回购公司股份",
+      "url": "https://www.36kr.com/newsflashes/4107786409412354",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:16:25.000Z",
+      "ai": false
+    },
+    {
+      "title": "OpenAI和Anthropic已回复欧盟人工智能办公室信息请求",
+      "url": "https://www.36kr.com/newsflashes/4107780323673605",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:10:13.000Z",
+      "ai": true
+    },
+    {
+      "title": "TikTok Shop黑五成绩单：美国同比增长84%，欧洲翻倍",
+      "url": "https://www.36kr.com/newsflashes/4107777903560200",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:07:46.000Z",
+      "ai": false
+    },
+    {
+      "title": "现货白银涨幅扩大至3%",
+      "url": "https://www.36kr.com/newsflashes/4107773202957832",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T12:02:59.000Z",
+      "ai": false
+    },
+    {
+      "title": "嘉美包装：总经理陈民辞职，公司拟聘任甘洪为总经理",
+      "url": "https://www.36kr.com/newsflashes/4107764415039235",
+      "source": "36氪",
+      "sourceId": "36kr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T11:54:02.000Z",
+      "ai": false
+    },
+    {
+      "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+      "url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T11:29:00.000Z",
+      "ai": true
+    },
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T10:59:39.000Z",
+      "ai": true
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 11 部作品",
+      "url": "https://sspai.com/post/120420",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T10:43:13.000Z",
+      "ai": false
+    },
+    {
+      "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+      "url": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T10:42:00.000Z",
+      "ai": true
+    },
+    {
+      "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
+      "url": "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T10:38:00.000Z",
+      "ai": true
+    },
+    {
+      "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+      "url": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sourceId": "ifanr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T10:00:14.000Z",
+      "ai": true
+    },
+    {
+      "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+      "url": "https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "sourceId": "ifanr",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T08:56:09.000Z",
+      "ai": true
+    },
+    {
+      "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
+      "url": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T08:56:00.000Z",
+      "ai": true
+    },
+    {
+      "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
+      "url": "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T08:44:00.000Z",
+      "ai": true
+    },
+    {
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T08:36:54.000Z",
+      "ai": true
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T08:31:46.000Z",
+      "ai": true
     },
     {
       "title": "把六个座位换成六个气缸，宝马 M240i 才是「理想的家」",
@@ -167,195 +1243,6 @@
       "sourceId": "ifanr",
       "lang": "zh",
       "publishedAt": "2026-12-11T08:24:23.000Z",
-      "ai": false
-    },
-    {
-      "title": "关海涛回应“荣耀国内手机 W49 单周份额 13.8%”：依旧安卓第一，持续向优秀学习",
-      "url": "https://www.ithome.com/1/040/535.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:20:47.000Z",
-      "ai": false
-    },
-    {
-      "title": "香港金管局与银联国际推出“转数快 x 银联二维码支付”服务，12 月 14 日上线",
-      "url": "https://www.ithome.com/1/040/534.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:16:58.000Z",
-      "ai": false
-    },
-    {
-      "title": "恒指收跌0.88%，恒生科技指数涨0.31%",
-      "url": "https://www.36kr.com/newsflashes/4107546273646085",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:12:08.000Z",
-      "ai": false
-    },
-    {
-      "title": "比亚迪第三代秦 PLUS EV 将于 12 月 16 日上市，续航或将调整",
-      "url": "https://www.ithome.com/1/040/533.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:11:52.000Z",
-      "ai": false
-    },
-    {
-      "title": "长鑫科技等入列，科创 50 调样正式生效",
-      "url": "https://www.ithome.com/1/040/532.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:11:18.000Z",
-      "ai": false
-    },
-    {
-      "title": "123 云盘回应免费用户呼声：每月赠送 20GB 文件首传流量，每日 2~9 点可取回私人文件",
-      "url": "https://www.ithome.com/1/040/531.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:03:12.000Z",
-      "ai": false
-    },
-    {
-      "title": "比亚迪腾势 Z9S 新一轮 OTA 升级：新增电吸门解闭锁音效、下车泊入车位自选等",
-      "url": "https://www.ithome.com/1/040/530.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:01:31.000Z",
-      "ai": false
-    },
-    {
-      "title": "现货黄金向上触及3700美元",
-      "url": "https://www.36kr.com/newsflashes/4107535642134024",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:01:19.000Z",
-      "ai": false
-    },
-    {
-      "title": "十铨预告 10400MT/s DDR5 CUDIMM 内存模组，已送样板厂进行兼容性验证",
-      "url": "https://www.ithome.com/1/040/528.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:59:59.000Z",
-      "ai": false
-    },
-    {
-      "title": "Switch 平台优化难度超预估，国产像素武侠游戏《逸剑风云决》主机版延期至 2027 年 3 月 18 日发售",
-      "url": "https://www.ithome.com/1/040/527.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:59:42.000Z",
-      "ai": false
-    },
-    {
-      "title": "货拉拉回应“摩托车被他人下单盗去异地”：案件相关责任以司法机关认定为准，将常态化开展司机安全培训",
-      "url": "https://www.ithome.com/1/040/526.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:58:03.000Z",
-      "ai": false
-    },
-    {
-      "title": "OpenAI测试新功能：可替你打电话",
-      "url": "https://www.36kr.com/newsflashes/4107529325741574",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:54:54.000Z",
-      "ai": true
-    },
-    {
-      "title": "GPD：WIN Max 3 旧版前端易引发死机、键盘延迟，建议尽快更新 GPDTool 至 1.70",
-      "url": "https://www.ithome.com/1/040/524.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:53:54.000Z",
-      "ai": false
-    },
-    {
-      "title": "小米 18 同款滤镜调色盘开启下放，小米 17 系列率先体验",
-      "url": "https://www.ithome.com/1/040/523.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:53:30.000Z",
-      "ai": false
-    },
-    {
-      "title": "曝苹果 iPhone 18 Pro 系列国行累计激活超 1000 万台，用时 81 天",
-      "url": "https://www.ithome.com/1/040/522.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:52:41.000Z",
-      "ai": false
-    },
-    {
-      "title": "玛莎拉蒂全新 Levante SUV 内饰曝光：中控屏能升降，实体按键也保留了",
-      "url": "https://www.ithome.com/1/040/521.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:51:34.000Z",
-      "ai": false
-    },
-    {
-      "title": "华为 Mate X8 / 90 Air 手机首销 3 天激活销量曝光：前者约 10 万台、后者约 3.3 万台",
-      "url": "https://www.ithome.com/1/040/520.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:51:11.000Z",
-      "ai": false
-    },
-    {
-      "title": "香港与伦敦金银市场协会签署协议，落实黄金交割标准",
-      "url": "https://www.36kr.com/newsflashes/4107525189535240",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:50:41.000Z",
-      "ai": false
-    },
-    {
-      "title": "《新 · 驯龙高手 2》真人电影首曝预告：原班主创悉数回归，2027 年 6 月北美上映",
-      "url": "https://www.ithome.com/1/040/519.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:49:28.000Z",
-      "ai": false
-    },
-    {
-      "title": "《深渊传奇 重响》官宣：2005 年原作重制版，2027 年发售",
-      "url": "https://www.ithome.com/1/040/514.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:41:53.000Z",
-      "ai": false
-    },
-    {
-      "title": "比亚迪回应劳务派遣及薪酬管理问题",
-      "url": "https://www.ithome.com/1/040/513.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:41:20.000Z",
       "ai": false
     },
     {
@@ -369,220 +1256,13 @@
       "titleZh": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序"
     },
     {
-      "title": "上海：推进保险资金投资黄金业务试点扩围，吸引资管资金等中长期资金投资黄金",
-      "url": "https://www.36kr.com/newsflashes/4107515809580804",
-      "source": "36氪",
-      "sourceId": "36kr",
+      "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+      "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+      "source": "雷锋网",
+      "sourceId": "leiphone",
       "lang": "zh",
-      "publishedAt": "2026-12-11T07:41:09.000Z",
-      "ai": false
-    },
-    {
-      "title": "上海：加强跨部门监管合作，打击跨境收支领域违法违规活动",
-      "url": "https://www.36kr.com/newsflashes/4107515133150983",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:40:27.000Z",
-      "ai": false
-    },
-    {
-      "title": "荣耀首届全球创作者盛典定档 12 月 16 日，与阿莱战略合作将全面升级",
-      "url": "https://www.ithome.com/1/040/512.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:39:52.000Z",
-      "ai": false
-    },
-    {
-      "title": "上海：鼓励企业集团在沪设立财资中心，依托资金池集中管理使用全球资金",
-      "url": "https://www.36kr.com/newsflashes/4107514304185856",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:39:37.000Z",
-      "ai": false
-    },
-    {
-      "title": "上海：推动金融领域算力、语料、评测体系、中试基地等人工智能应用基础设施建设",
-      "url": "https://www.36kr.com/newsflashes/4107513651840518",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:38:57.000Z",
+      "publishedAt": "2026-12-11T07:24:00.000Z",
       "ai": true
-    },
-    {
-      "title": "上海：到2030年，基本建成人民币资产全球配置中心、风险管理中心",
-      "url": "https://www.36kr.com/newsflashes/4107512746444292",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:38:02.000Z",
-      "ai": false
-    },
-    {
-      "title": "苹果推出托管式分期购iPhone机制，逾期未还款手机将受限",
-      "url": "https://www.36kr.com/newsflashes/4107507266422535",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:32:27.000Z",
-      "ai": false
-    },
-    {
-      "title": "仅用时 7 个月，第 10 万台吉利 i-HEV 产品星瑞 L PLUS 下线",
-      "url": "https://www.ithome.com/1/040/511.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:29:45.000Z",
-      "ai": false
-    },
-    {
-      "title": "《极限竞速：地平线 6》首个 DLC“赛车手乐园”更多信息公布：主舞台设在冲绳，车漆、底盘灯免费送",
-      "url": "https://www.ithome.com/1/040/510.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:26:48.000Z",
-      "ai": false
-    },
-    {
-      "title": "《最终幻想 7：启示录》PC 端配置需求公布：高画质 4K@60 需 7900 XTX / 5070 Ti 显卡",
-      "url": "https://www.ithome.com/1/040/509.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:26:00.000Z",
-      "ai": false
-    },
-    {
-      "title": "阿维塔 10% 股权挂牌首轮延期：转让底价 31.828 亿元",
-      "url": "https://www.ithome.com/1/040/508.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:25:48.000Z",
-      "ai": false
-    },
-    {
-      "title": "春秋电子：依托现有结构件产品拓展机器人领域应用，但目前规模较小",
-      "url": "https://www.36kr.com/newsflashes/4107498417030914",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:23:27.000Z",
-      "ai": false
-    },
-    {
-      "title": "数据港：已建成并运营36座数据中心",
-      "url": "https://www.36kr.com/newsflashes/4107498008004355",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:23:02.000Z",
-      "ai": false
-    },
-    {
-      "title": "消息称某厂 50Mp 1/2\" 10X 潜望镜评估中，预计为华为新机",
-      "url": "https://www.ithome.com/1/040/507.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:20:17.000Z",
-      "ai": false
-    },
-    {
-      "title": "“电动 TT”已在路上：奥迪纯电跑车 C-Sport 路测首曝",
-      "url": "https://www.ithome.com/1/040/506.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:17:50.000Z",
-      "ai": false
-    },
-    {
-      "title": "中国商飞 C919 飞机安全承运旅客突破 1000 万人次",
-      "url": "https://www.ithome.com/1/040/504.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:17:13.000Z",
-      "ai": false
-    },
-    {
-      "title": "CF 首次转向买断制单机：腾讯《穿越火线：潜伏》开启全平台预约，游戏计划 2027 年发售",
-      "url": "https://www.ithome.com/1/040/502.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:13:44.000Z",
-      "ai": false
-    },
-    {
-      "title": "Stellantis与加拿大政府、安大略省及工会达成协议，将重新开发布兰普顿工厂",
-      "url": "https://www.36kr.com/newsflashes/4107486112057092",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:10:56.000Z",
-      "ai": false
-    },
-    {
-      "title": "字节 AI 办公新政曝光：最高每月 1500 美元额度，支持各类内外部 AI 工具、超额个人需承担阶梯费用",
-      "url": "https://www.ithome.com/1/040/501.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:07:38.000Z",
-      "ai": true
-    },
-    {
-      "title": "习近平将赴美国出席二十国集团领导人峰会",
-      "url": "https://www.36kr.com/newsflashes/4107482588661507",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:07:21.000Z",
-      "ai": false
-    },
-    {
-      "title": "央视曝光 AI 短剧课程骗局：声称 0 基础、高收入，退款无门",
-      "url": "https://www.ithome.com/1/040/498.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:05:45.000Z",
-      "ai": true
-    },
-    {
-      "title": "SK 会长崔泰源：AI 智能体、人形机器人将重塑存储芯片的使用方式",
-      "url": "https://www.ithome.com/1/040/497.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:05:32.000Z",
-      "ai": true
-    },
-    {
-      "title": "山姆回应闲鱼 150 元开会员卡：进不去店不负责，出借账号属违规",
-      "url": "https://www.ithome.com/1/040/493.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:04:40.000Z",
-      "ai": false
-    },
-    {
-      "title": "A股三大指数集体收跌，贵金属板块下挫",
-      "url": "https://www.36kr.com/newsflashes/4107477874378244",
-      "source": "36氪",
-      "sourceId": "36kr",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T07:02:33.000Z",
-      "ai": false
     },
     {
       "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
@@ -594,196 +1274,6 @@
       "ai": false
     },
     {
-      "title": "CUMI 与英飞凌合作，建设印度最大、最先进碳化硅衬底晶圆制造厂",
-      "url": "https://www.ithome.com/1/040/477.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:59:55.000Z",
-      "ai": false
-    },
-    {
-      "title": "暴雪战网 Battle.net 迎来成立 30 周年：官方上线时光漫游年度回顾功能，玩家可查看游戏生涯里程碑",
-      "url": "https://www.ithome.com/1/040/463.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:55:27.000Z",
-      "ai": false
-    },
-    {
-      "title": "《权力的游戏》衍生剧《七王国的骑士》回归，第二季首支预告放出",
-      "url": "https://www.ithome.com/1/040/461.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:54:21.000Z",
-      "ai": false
-    },
-    {
-      "title": "OpenAI 在华首家子公司“奥链”落地，布局供应链管理、软件开发等业务",
-      "url": "https://www.ithome.com/1/040/454.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:52:02.000Z",
-      "ai": true
-    },
-    {
-      "title": "大有境界：哈苏官宣 12 月 17 日举办发布会，预估将推新款 XCD 镜头",
-      "url": "https://www.ithome.com/1/040/443.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:45:37.000Z",
-      "ai": false
-    },
-    {
-      "title": "我国首次实现全连接量子网络突破无中继网络容量界限：三个用户之间可“两两同时”生成安全密钥，不必“轮流切换”",
-      "url": "https://www.ithome.com/1/040/440.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:36:27.000Z",
-      "ai": false
-    },
-    {
-      "title": "Pulsar eS X2 无线鼠标国行率先上市：VAXEE 联合开发，1299 元",
-      "url": "https://www.ithome.com/1/040/439.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:35:13.000Z",
-      "ai": false
-    },
-    {
-      "title": "《辛普森一家：横冲直撞》重制版官宣，预计明年夏季登陆多平台",
-      "url": "https://www.ithome.com/1/040/438.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:32:12.000Z",
-      "ai": false
-    },
-    {
-      "title": "2027 款奔驰 VLE 长轴距版电动原型车路测图曝光",
-      "url": "https://www.ithome.com/1/040/437.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:29:04.000Z",
-      "ai": false
-    },
-    {
-      "title": "美光率先出样车用 LPDDR6 内存：基于 1γ 工艺，系统带宽突破 2TB/s",
-      "url": "https://www.ithome.com/1/040/436.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:25:45.000Z",
-      "ai": false
-    },
-    {
-      "title": "开智驾后双手离开方向盘一边吃东西一边拍视频，广西桂林市一驾驶人被依法处罚",
-      "url": "https://www.ithome.com/1/040/435.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:20:47.000Z",
-      "ai": false
-    },
-    {
-      "title": "泰坦军团推出 M34E7V 曲面带鱼屏显示器：34 英寸 2160P 180Hz 双模，3888 元",
-      "url": "https://www.ithome.com/1/040/434.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:20:22.000Z",
-      "ai": false
-    },
-    {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-11T06:19:26.000Z",
-      "ai": true,
-      "titleZh": "如何使用 AI 制作真正的像素艺术游戏"
-    },
-    {
-      "title": "终端复用器 Tmux 3.8a 发布：修复 3 处崩溃问题",
-      "url": "https://www.ithome.com/1/040/432.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:16:26.000Z",
-      "ai": false
-    },
-    {
-      "title": "新研究：仅十分之一大型企业用先进 AI 模型做网络安全防护",
-      "url": "https://www.ithome.com/1/040/431.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:14:09.000Z",
-      "ai": true
-    },
-    {
-      "title": "Keychron 推出 B0 Max 剪刀脚数字键盘：提供 4 颗宏键和旋钮，350hr 续航",
-      "url": "https://www.ithome.com/1/040/430.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:13:31.000Z",
-      "ai": false
-    },
-    {
-      "title": "福建福州开启新一轮国补活动，购 6000 元以上数码产品提供 10% 补贴",
-      "url": "https://www.ithome.com/1/040/429.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:12:42.000Z",
-      "ai": false
-    },
-    {
-      "title": "虚幻引擎 5.9 发布：AI 智能体深度入驻编辑器，植被会被爆炸吹弯",
-      "url": "https://www.ithome.com/1/040/428.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:07:09.000Z",
-      "ai": true
-    },
-    {
-      "title": "Counterpoint：中美英德印五大市场四成消费者或因涨价考虑翻新机",
-      "url": "https://www.ithome.com/1/040/426.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T06:02:28.000Z",
-      "ai": false
-    },
-    {
-      "title": "快舟航天：全国首个大尺寸碳陶喷管真空型液氧甲烷发动机顺利完成长程试车考核",
-      "url": "https://www.ithome.com/1/040/422.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:54:31.000Z",
-      "ai": false
-    },
-    {
-      "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
-      "url": "https://www.ithome.com/1/040/421.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:50:20.000Z",
-      "ai": true
-    },
-    {
       "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
       "url": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
       "source": "雷锋网",
@@ -791,15 +1281,6 @@
       "lang": "zh",
       "publishedAt": "2026-12-11T05:48:00.000Z",
       "ai": true
-    },
-    {
-      "title": "吉利汽车将正式进入加拿大市场：首款车型 Geely E5 发布，2027 年上市",
-      "url": "https://www.ithome.com/1/040/420.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:45:05.000Z",
-      "ai": false
     },
     {
       "title": "独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机",
@@ -811,22 +1292,13 @@
       "ai": true
     },
     {
-      "title": "英伟达股价承压：黄仁勋回归行情落幕，近 1 万亿美元市值涨幅已回吐",
-      "url": "https://www.ithome.com/1/040/418.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
       "lang": "zh",
-      "publishedAt": "2026-12-11T05:36:49.000Z",
+      "publishedAt": "2026-12-11T05:29:48.000Z",
       "ai": true
-    },
-    {
-      "title": "Kimi Work 接入超 30 款办公插件：含飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘等",
-      "url": "https://www.ithome.com/1/040/417.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:34:35.000Z",
-      "ai": false
     },
     {
       "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
@@ -835,15 +1307,6 @@
       "sourceId": "leiphone",
       "lang": "zh",
       "publishedAt": "2026-12-11T05:28:00.000Z",
-      "ai": true
-    },
-    {
-      "title": "Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职",
-      "url": "https://www.ithome.com/1/040/414.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:23:17.000Z",
       "ai": true
     },
     {
@@ -856,68 +1319,12 @@
       "ai": false
     },
     {
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-11T05:00:21.000Z",
-      "ai": true,
-      "titleZh": "您的儿子是开源人工智能黑客吗？"
-    },
-    {
       "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
       "url": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
       "sourceId": "ifanr",
       "lang": "zh",
       "publishedAt": "2026-12-11T04:41:31.000Z",
-      "ai": false
-    },
-    {
-      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-      "url": "https://seg6.space/underlay/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-11T04:39:47.000Z",
-      "ai": false,
-      "titleZh": "Show HN：Underlay，在Mac上全屏运行Arch Linux，无需双系统启动"
-    },
-    {
-      "title": "中国纯电超跑“开进东京”！比亚迪仰望 U9 将加入《极限竞速：地平线 6》",
-      "url": "https://www.ithome.com/1/040/374.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T04:32:35.000Z",
-      "ai": false
-    },
-    {
-      "title": "《极限竞速：地平线 6》首个 DLC“赛车手乐园”明年 1 月 21 日上线",
-      "url": "https://www.ithome.com/1/040/373.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T04:20:26.000Z",
-      "ai": false
-    },
-    {
-      "title": "TGA 2026 年度游戏完整获奖名单公布：《GTA 6》大满贯，《影之刃零》摘得最佳动作游戏",
-      "url": "https://www.ithome.com/1/040/372.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T04:14:23.000Z",
-      "ai": false
-    },
-    {
-      "title": "甄子丹颁奖，《生化危机：爆发夜》电影斩获 TGA 2026 最佳游戏改编作品奖",
-      "url": "https://www.ithome.com/1/040/370.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T04:12:45.000Z",
       "ai": false
     },
     {
@@ -948,6 +1355,15 @@
       "ai": true
     },
     {
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T02:50:22.000Z",
+      "ai": true
+    },
+    {
       "title": "AI 时代，孩子还需要培养阅读能力吗？",
       "url": "https://sspai.com/post/118462",
       "source": "少数派",
@@ -957,14 +1373,13 @@
       "ai": true
     },
     {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-11T02:39:54.000Z",
-      "ai": true,
-      "titleZh": "美国政府和前沿人工智能实验室正密谋扼杀开源权重人工智能模型？"
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "url": "https://www.qbitai.com/2026/12/516501.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T02:35:21.000Z",
+      "ai": true
     },
     {
       "title": "独家丨华工博士团队创业，瞄准仿生机器人「造脸」",
@@ -976,16 +1391,6 @@
       "ai": true
     },
     {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-11T01:58:35.000Z",
-      "ai": true,
-      "titleZh": "Claude试图用一种虚构的语言来隐藏自己的思考。一位语言学家对其进行了解码"
-    },
-    {
       "title": "重塑民企渠道一年多，WPS 365在制造业跑出「新样本」",
       "url": "https://www.leiphone.com/category/gypractice/EpkUKfdCs50abtRH.html",
       "source": "雷锋网",
@@ -995,14 +1400,22 @@
       "ai": true
     },
     {
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-11T01:42:06.000Z",
-      "ai": false,
-      "titleZh": "预训练数据在错配中可以发挥重要作用"
+      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+      "url": "https://www.qbitai.com/2026/12/516470.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T01:44:17.000Z",
+      "ai": true
+    },
+    {
+      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516452.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T01:35:42.000Z",
+      "ai": true
     },
     {
       "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
@@ -1033,25 +1446,6 @@
       "ai": false
     },
     {
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-11T00:31:36.000Z",
-      "ai": true,
-      "titleZh": "Artex：人工智能自主渗透测试系统"
-    },
-    {
-      "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
-      "url": "http://www.geekpark.net/news/375238",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T00:21:26.000Z",
-      "ai": true
-    },
-    {
       "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
       "url": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
@@ -1061,14 +1455,34 @@
       "ai": false
     },
     {
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "source": "Hacker News",
-      "sourceId": "hn",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "sourceId": "openai",
       "lang": "en",
-      "publishedAt": "2026-12-10T23:32:35.000Z",
-      "ai": false,
-      "titleZh": "破解 HDCP 2.x – 第 1 部分：固件中的密钥"
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "ai": true,
+      "titleZh": "Mozilla 如何使用 GPT-6 Cyber 发现 146 个 Firefox 漏洞"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "HuggingFace",
+      "sourceId": "hf",
+      "lang": "en",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "ai": true,
+      "titleZh": "群组、个人、留言板和Artifactory：让群组发言在什么时候有帮助？"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "HuggingFace",
+      "sourceId": "hf",
+      "lang": "en",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "ai": true,
+      "titleZh": "从 Amazon S3 到 Hugging Face 存储桶的 PB 级流式复制"
     },
     {
       "title": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
@@ -1081,16 +1495,6 @@
       "titleZh": "这是黄仁勋阻止Nvidia芯片转售的计划"
     },
     {
-      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T21:16:05.000Z",
-      "ai": true,
-      "titleZh": "Multifactor（YC F25）正在招聘一名代理基础设施工程师，工作地点在旧金山"
-    },
-    {
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "source": "TechCrunch AI",
@@ -1099,116 +1503,6 @@
       "publishedAt": "2026-12-10T21:14:59.000Z",
       "ai": true,
       "titleZh": "谷歌工程师因“人工智能发展的鲁莽步伐”而辞职"
-    },
-    {
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T20:48:43.000Z",
-      "ai": false,
-      "titleZh": "请把上网本带回来"
-    },
-    {
-      "title": "Visualizing code helps a lot",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T20:24:57.000Z",
-      "ai": false,
-      "titleZh": "代码可视化很有帮助"
-    },
-    {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T20:13:06.000Z",
-      "ai": false,
-      "titleZh": "GitLab 向每个实例推送提示注入"
-    },
-    {
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T20:06:35.000Z",
-      "ai": false,
-      "titleZh": "MyTcl 是一款 Tcl/Tk IDE"
-    },
-    {
-      "title": "German restaurant serves up the full grandma experience",
-      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T20:05:21.000Z",
-      "ai": false,
-      "titleZh": "这家德国餐厅提供正宗的家常菜肴"
-    },
-    {
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T20:01:47.000Z",
-      "ai": false,
-      "titleZh": "注意力就是你所需要的一切"
-    },
-    {
-      "title": "How Boom Supersonic is building a jet engine from scratch [video]",
-      "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T19:46:01.000Z",
-      "ai": false,
-      "titleZh": "Boom Supersonic 如何从零开始打造喷气式发动机 [视频]"
-    },
-    {
-      "title": "Art is best seen in person",
-      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T19:40:09.000Z",
-      "ai": false,
-      "titleZh": "艺术品最好是亲眼欣赏"
-    },
-    {
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T19:39:30.000Z",
-      "ai": false,
-      "titleZh": "ZAYA1.5-8B-Diffusion：在 SWE-bench 上通过验证，解码速度提升 2.1 倍"
-    },
-    {
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T19:37:37.000Z",
-      "ai": false,
-      "titleZh": "Grafana为可观测性引入了开放权重模型"
-    },
-    {
-      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "lang": "en",
-      "publishedAt": "2026-12-10T19:17:07.000Z",
-      "ai": false,
-      "titleZh": "漏洞泛滥是 40 年的技术债务 [pdf]"
     },
     {
       "title": "The Open Data Behind Nemotron Models",
@@ -1368,15 +1662,6 @@
       "ai": false
     },
     {
-      "title": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
-      "url": "http://www.geekpark.net/news/375235",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T13:03:03.000Z",
-      "ai": true
-    },
-    {
       "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
       "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
       "source": "TechCrunch AI",
@@ -1385,15 +1670,6 @@
       "publishedAt": "2026-12-10T13:00:00.000Z",
       "ai": true,
       "titleZh": "Palantir前员工押注AI编码工具的缺陷，估值达13.5亿美元"
-    },
-    {
-      "title": "70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」",
-      "url": "http://www.geekpark.net/news/375233",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T12:18:31.000Z",
-      "ai": true
     },
     {
       "title": "Additional privacy information for Australian users",
@@ -1406,42 +1682,6 @@
       "titleZh": "针对澳大利亚用户的额外隐私信息"
     },
     {
-      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
-      "url": "http://www.geekpark.net/news/375231",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T11:24:24.000Z",
-      "ai": true
-    },
-    {
-      "title": "一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业",
-      "url": "http://www.geekpark.net/news/375230",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T11:07:24.000Z",
-      "ai": false
-    },
-    {
-      "title": "鸿蒙终端破亿，独立开发者和大厂都在寻找新机会",
-      "url": "https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T10:45:00.000Z",
-      "ai": true
-    },
-    {
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "url": "https://www.qbitai.com/2026/12/516410.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T10:39:10.000Z",
-      "ai": true
-    },
-    {
       "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
       "url": "https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
@@ -1449,24 +1689,6 @@
       "lang": "zh",
       "publishedAt": "2026-12-10T10:28:18.000Z",
       "ai": false
-    },
-    {
-      "title": "阿里最新视频生成大模型 HappyWan 已上架百度词元所",
-      "url": "https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T09:26:00.000Z",
-      "ai": true
-    },
-    {
-      "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
-      "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T09:23:00.000Z",
-      "ai": true
     },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -1477,42 +1699,6 @@
       "publishedAt": "2026-12-10T09:18:08.000Z",
       "ai": true,
       "titleZh": "QVAC TranscribePsy2：从手机到 GPU，实现更准确的多语言语音识别"
-    },
-    {
-      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-      "url": "https://www.qbitai.com/2026/12/516403.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T09:09:23.000Z",
-      "ai": true
-    },
-    {
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "url": "https://www.qbitai.com/2026/12/516393.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T08:54:39.000Z",
-      "ai": true
-    },
-    {
-      "title": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”",
-      "url": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T08:49:00.000Z",
-      "ai": true
-    },
-    {
-      "title": "大疆农业发布多款智能农机装备 首次推出自动补给与田间灌溉系统",
-      "url": "https://www.leiphone.com/category/industrynews/OE47qQLCHSNgInN2.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T08:47:00.000Z",
-      "ai": true
     },
     {
       "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
@@ -1543,75 +1729,12 @@
       "titleZh": "利用人工智能重建分子结构"
     },
     {
-      "title": "ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD",
-      "url": "https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T07:42:00.000Z",
-      "ai": true
-    },
-    {
-      "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
-      "url": "https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T07:37:00.000Z",
-      "ai": true
-    },
-    {
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "url": "https://www.qbitai.com/2026/12/516330.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T07:23:45.000Z",
-      "ai": true
-    },
-    {
-      "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
-      "url": "http://www.geekpark.net/news/375204",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T07:23:19.000Z",
-      "ai": true
-    },
-    {
-      "title": "蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目",
-      "url": "https://www.leiphone.com/category/industrynews/vhG3ojXWnLZ5e8TT.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T07:11:00.000Z",
-      "ai": true
-    },
-    {
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "url": "https://www.qbitai.com/2026/12/516326.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T07:10:13.000Z",
-      "ai": true
-    },
-    {
       "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
       "url": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
       "sourceId": "ifanr",
       "lang": "zh",
       "publishedAt": "2026-12-10T06:20:18.000Z",
-      "ai": true
-    },
-    {
-      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-      "url": "https://www.qbitai.com/2026/12/516318.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T06:13:21.000Z",
       "ai": true
     },
     {
@@ -1622,33 +1745,6 @@
       "lang": "zh",
       "publishedAt": "2026-12-10T06:10:09.000Z",
       "ai": false
-    },
-    {
-      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-      "url": "https://www.qbitai.com/2026/12/516312.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T06:07:23.000Z",
-      "ai": true
-    },
-    {
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "url": "https://www.qbitai.com/2026/12/516244.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T03:56:41.000Z",
-      "ai": true
-    },
-    {
-      "title": "腾讯音乐副总裁潘才俊发文支持谷建芬维权",
-      "url": "https://www.leiphone.com/category/industrynews/8PXgWjS3gZOYytYf.html",
-      "source": "雷锋网",
-      "sourceId": "leiphone",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T03:50:00.000Z",
-      "ai": true
     },
     {
       "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
@@ -1696,15 +1792,6 @@
       "publishedAt": "2026-12-10T00:38:14.000Z",
       "ai": true,
       "titleZh": "英伟达刚刚发布了一系列关于其业务问题的新警告"
-    },
-    {
-      "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道",
-      "url": "http://www.geekpark.net/news/375151",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-10T00:16:35.000Z",
-      "ai": true
     },
     {
       "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
@@ -1795,36 +1882,6 @@
       "titleZh": "英伟达将首席执行官黄仁勋的薪水降至 1 美元"
     },
     {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "lang": "en",
-      "publishedAt": "2026-12-09T21:17:22.000Z",
-      "ai": true,
-      "titleZh": "World Mechanics 成立，并获得3000万美元的资金，用于深入研究为机器人提供动力的AI技术"
-    },
-    {
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:53:13.000Z",
-      "ai": true,
-      "titleZh": "霍利参议员提出数据中心暂停法案，这是共和党人的首项此类法案"
-    },
-    {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "lang": "en",
-      "publishedAt": "2026-12-09T20:04:30.000Z",
-      "ai": true,
-      "titleZh": "人工智能的杰文斯悖论可能正在失去动力"
-    },
-    {
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "source": "HuggingFace",
@@ -1835,16 +1892,6 @@
       "titleZh": "使用 Lenovo ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么"
     },
     {
-      "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "lang": "en",
-      "publishedAt": "2026-12-09T19:00:00.000Z",
-      "ai": true,
-      "titleZh": "Claude 的新“探索”页面将让您找到同事创建的构件"
-    },
-    {
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "source": "OpenAI",
@@ -1853,16 +1900,6 @@
       "publishedAt": "2026-12-09T18:00:00.000Z",
       "ai": true,
       "titleZh": "OpenAI与Moonshot合作，推出早期干预措施，以帮助预防与暴力相关的伤害"
-    },
-    {
-      "title": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "lang": "en",
-      "publishedAt": "2026-12-09T17:50:19.000Z",
-      "ai": true,
-      "titleZh": "随着谷歌推出其人工智能代理“minis”，Meta的Muse也登陆Messenger"
     },
     {
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -1895,48 +1932,12 @@
       "titleZh": "马自达和OpenAI如何借助Astra重新思考汽车设计"
     },
     {
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-09T15:49:30.000Z",
-      "ai": true
-    },
-    {
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "lang": "zh",
-      "publishedAt": "2026-12-09T15:22:15.000Z",
-      "ai": true
-    },
-    {
       "title": "限时 16.98 万起！全系激光雷达+宁德时代电池，吉利银河 M8 正式上市",
       "url": "https://www.ifanr.com/1700360?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
       "sourceId": "ifanr",
       "lang": "zh",
       "publishedAt": "2026-12-09T14:56:22.000Z",
-      "ai": false
-    },
-    {
-      "title": "字节告别「APP 工厂」",
-      "url": "http://www.geekpark.net/news/375150",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-09T13:05:15.000Z",
-      "ai": false
-    },
-    {
-      "title": "决战 384 天：阿里与荣耀战略合作始末",
-      "url": "http://www.geekpark.net/news/375142",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "lang": "zh",
-      "publishedAt": "2026-12-09T10:22:40.000Z",
       "ai": false
     },
     {
@@ -1960,6 +1961,14 @@
   ],
   "data": {
     "github": [
+      {
+        "name": "MANMAY01-bug/local-llm-chat-ui",
+        "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+        "stars": 223,
+        "desc": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API ke",
+        "lang": "",
+        "createdAt": "2026-12-11T19:20:08Z"
+      },
       {
         "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
         "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
@@ -2011,7 +2020,7 @@
       {
         "name": "Hazrat-Ali9/Applied-AI-Engineering",
         "url": "https://github.com/Hazrat-Ali9/Applied-AI-Engineering",
-        "stars": 54,
+        "stars": 56,
         "desc": "🍏 Applied 🍎 AI 🍑 Engineering 🫐 is 🥦 a 🍆 comprehensive 🌶 engineering 🍐 discipline 🥥 focused 🍟 on 🥒 integrating 🌮 artificial 🥩 intelligence 🍯 into \ud83c",
         "lang": "",
         "createdAt": "2026-12-08T11:55:26Z"
@@ -2019,7 +2028,7 @@
       {
         "name": "paname-lib/paname",
         "url": "https://github.com/paname-lib/paname",
-        "stars": 48,
+        "stars": 54,
         "desc": "Run extraction techniques on AI models.",
         "lang": "Python",
         "createdAt": "2026-11-30T10:17:56Z"
@@ -2047,100 +2056,92 @@
         "desc": "The CPU-First Vector Search Engine - Fast, accurate semantic retrieval in a compact memory footprint on standard hardware. Zero GPU required. Built for producti",
         "lang": "Rust",
         "createdAt": "2026-12-01T09:55:38Z"
-      },
-      {
-        "name": "lucidrains/PENNe-pytorch",
-        "url": "https://github.com/lucidrains/PENNe-pytorch",
-        "stars": 16,
-        "desc": "Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
-        "lang": "Python",
-        "createdAt": "2026-12-03T18:49:22Z"
       }
     ],
     "huggingface": [
       {
         "id": "Qwen/Qwen4-35B-A3B",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "likes": 8185,
-        "downloads": 214555,
+        "likes": 8582,
+        "downloads": 244580,
         "task": "image-text-to-text"
       },
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-        "likes": 3284,
-        "downloads": 22053345,
-        "task": "image-text-to-text"
-      },
-      {
-        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 2696,
-        "downloads": 6120465,
+        "likes": 3461,
+        "downloads": 24144575,
         "task": "image-text-to-text"
       },
       {
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 1505,
-        "downloads": 2238683,
+        "likes": 1774,
+        "downloads": 2793716,
         "task": "image-text-to-text"
       },
       {
-        "id": "baidu/Unlimited-SVG",
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "likes": 3111,
-        "downloads": 35075,
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 3038,
+        "downloads": 7178563,
         "task": "image-text-to-text"
       },
       {
         "id": "ideogram-ai/Ideogram-4.6-dev",
         "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-        "likes": 710,
-        "downloads": 1481,
+        "likes": 837,
+        "downloads": 3749,
         "task": "image-to-image"
+      },
+      {
+        "id": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "likes": 3172,
+        "downloads": 36815,
+        "task": "image-text-to-text"
       },
       {
         "id": "CohereLabs/cohere-transcribe-2.0",
         "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-        "likes": 798,
-        "downloads": 15019,
+        "likes": 873,
+        "downloads": 18559,
         "task": "automatic-speech-recognition"
-      },
-      {
-        "id": "Amazon-FMR/Ergo",
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "likes": 2989,
-        "downloads": 39690,
-        "task": "text-generation"
       },
       {
         "id": "Nanbeige/Nanbeige4.3-3B",
         "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-        "likes": 663,
-        "downloads": 2847,
+        "likes": 1077,
+        "downloads": 5992,
         "task": "text-generation"
+      },
+      {
+        "id": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "likes": 3058,
+        "downloads": 43114,
+        "task": "text-generation"
+      },
+      {
+        "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "likes": 619,
+        "downloads": 116145,
+        "task": "image-to-image"
       },
       {
         "id": "strata-engine/Qwen4-35B-A3B-Strata",
         "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-        "likes": 854,
-        "downloads": 1325352,
+        "likes": 914,
+        "downloads": 1458348,
         "task": "text-generation"
       },
       {
-        "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-        "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-        "likes": 1403,
-        "downloads": 325826,
-        "task": "text-generation"
-      },
-      {
-        "id": "Qwen/Qwen4-35B-A3B-FP8",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-        "likes": 927,
-        "downloads": 156790,
-        "task": "image-text-to-text"
+        "id": "GensPI/Vidu-S3",
+        "url": "https://huggingface.co/GensPI/Vidu-S3",
+        "likes": 594,
+        "downloads": 0,
+        "task": "image-to-video"
       }
     ]
   },
@@ -2148,112 +2149,112 @@
     "windowHours": 48,
     "keywords": [
       {
-        "word": "发布",
-        "count": 12,
-        "delta": -11
-      },
-      {
-        "word": "Agent",
+        "word": "GPT",
         "count": 10,
-        "delta": 0
-      },
-      {
-        "word": "机器人",
-        "count": 7,
-        "delta": 3
-      },
-      {
-        "word": "NVIDIA",
-        "count": 6,
-        "delta": 2
+        "delta": 9
       },
       {
         "word": "OpenAI",
-        "count": 5,
-        "delta": 1
+        "count": 9,
+        "delta": 4
       },
       {
-        "word": "英伟达",
-        "count": 4,
-        "delta": -4
+        "word": "发布",
+        "count": 7,
+        "delta": -5
+      },
+      {
+        "word": "Claude",
+        "count": 5,
+        "delta": 3
       },
       {
         "word": "Anthropic",
-        "count": 3,
-        "delta": 0
+        "count": 4,
+        "delta": 1
       },
       {
-        "word": "投资",
+        "word": "DeepSeek",
+        "count": 3,
+        "delta": 2
+      },
+      {
+        "word": "英伟达",
+        "count": 3,
+        "delta": -1
+      },
+      {
+        "word": "NVIDIA",
+        "count": 3,
+        "delta": -3
+      },
+      {
+        "word": "智能体",
         "count": 3,
         "delta": 1
       },
       {
-        "word": "产品",
+        "word": "机器人",
+        "count": 3,
+        "delta": -4
+      },
+      {
+        "word": "教育",
         "count": 3,
         "delta": 3
       },
       {
-        "word": "Claude",
+        "word": "Agent",
         "count": 2,
-        "delta": 0
+        "delta": -8
       },
       {
-        "word": "智能体",
+        "word": "大模型",
         "count": 2,
-        "delta": 0
+        "delta": 1
       },
       {
         "word": "融资",
         "count": 2,
-        "delta": 1
-      },
-      {
-        "word": "算力",
-        "count": 2,
         "delta": 0
       },
       {
-        "word": "GPT",
-        "count": 1,
-        "delta": -2
+        "word": "GPU",
+        "count": 2,
+        "delta": 1
+      },
+      {
+        "word": "API",
+        "count": 2,
+        "delta": 2
+      },
+      {
+        "word": "创业",
+        "count": 2,
+        "delta": 2
       },
       {
         "word": "Gemini",
         "count": 1,
-        "delta": -2
-      },
-      {
-        "word": "DeepSeek",
-        "count": 1,
-        "delta": 1
-      },
-      {
-        "word": "大模型",
-        "count": 1,
         "delta": 0
       },
       {
-        "word": "开源",
+        "word": "投资",
         "count": 1,
-        "delta": -1
+        "delta": -2
       },
       {
         "word": "芯片",
         "count": 1,
-        "delta": -4
-      },
-      {
-        "word": "GPU",
-        "count": 1,
         "delta": 0
       },
       {
-        "word": "训练",
+        "word": "算力",
         "count": 1,
-        "delta": 0
+        "delta": -1
       },
       {
-        "word": "视频生成",
+        "word": "医疗",
         "count": 1,
         "delta": 1
       }
@@ -2261,153 +2262,135 @@
     "signals": [
       {
         "type": "up",
-        "text": "「机器人」热度上升 +3（当前 7 次提及）"
+        "text": "「GPT」热度上升 +9（当前 10 次提及）"
       },
       {
         "type": "up",
-        "text": "「产品」热度上升 +3（当前 3 次提及）"
+        "text": "「OpenAI」热度上升 +4（当前 9 次提及）"
       },
       {
         "type": "up",
-        "text": "「NVIDIA」热度上升 +2（当前 6 次提及）"
+        "text": "「Claude」热度上升 +3（当前 5 次提及）"
       },
       {
         "type": "money",
-        "text": "检测到 9 条融资 / 资本相关资讯，注意风口与钱的方向"
+        "text": "检测到 11 条融资 / 资本相关资讯，注意风口与钱的方向"
       },
       {
         "type": "code",
         "text": "GitHub 近 14 天新增 12 个高星 AI 项目，可从中找工具与选题"
       }
     ],
-    "fundingCount": 9
+    "fundingCount": 11
   },
   "opportunities": [
     {
-      "type": "新工具上线",
-      "icon": "🛠",
-      "action": "第一时间做图文教程 / 录屏测评，抢首发流量（这类人少、涨粉快）",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11T07:41:20.000Z"
+      "type": "资本动向",
+      "icon": "💰",
+      "action": "判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感",
+      "title": "成都国资通过参与基金投资DeepSeek",
+      "url": "https://www.36kr.com/newsflashes/4108561331439105",
+      "source": "36氪",
+      "publishedAt": "2026-12-12T02:00:39.000Z"
+    },
+    {
+      "type": "资本动向",
+      "icon": "💰",
+      "action": "判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感",
+      "title": "OpenAI据悉计划最早于2027年初IPO",
+      "url": "https://www.36kr.com/newsflashes/4108586340206344",
+      "source": "36氪",
+      "publishedAt": "2026-12-12T01:50:09.000Z"
     },
     {
       "type": "商业落地",
       "icon": "🏢",
       "action": "写行业应用拆解，对口 B 端人群，适合接高价代做",
-      "title": "OpenAI 在华首家子公司“奥链”落地，布局供应链管理、软件开发等业务",
-      "url": "https://www.ithome.com/1/040/454.htm",
+      "title": "消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%",
+      "url": "https://www.ithome.com/1/040/813.htm",
       "source": "IT之家",
-      "publishedAt": "2026-12-11T06:52:02.000Z"
+      "publishedAt": "2026-12-12T00:49:18.000Z"
+    },
+    {
+      "type": "资本动向",
+      "icon": "💰",
+      "action": "判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感",
+      "title": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上 IPO 纪录",
+      "url": "https://www.ithome.com/1/040/808.htm",
+      "source": "IT之家",
+      "publishedAt": "2026-12-12T00:25:18.000Z"
     },
     {
       "type": "新模型",
       "icon": "🧠",
       "action": "做横向对比测评、使用技巧、避坑指南，最适合学生视角",
-      "title": "新研究：仅十分之一大型企业用先进 AI 模型做网络安全防护",
-      "url": "https://www.ithome.com/1/040/431.htm",
+      "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+      "url": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "publishedAt": "2026-12-11T23:35:25.000Z"
+    },
+    {
+      "type": "新模型",
+      "icon": "🧠",
+      "action": "做横向对比测评、使用技巧、避坑指南，最适合学生视角",
+      "title": "OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解",
+      "url": "https://www.ithome.com/1/040/785.htm",
       "source": "IT之家",
-      "publishedAt": "2026-12-11T06:14:09.000Z"
+      "publishedAt": "2026-12-11T22:48:04.000Z"
+    },
+    {
+      "type": "新模型",
+      "icon": "🧠",
+      "action": "做横向对比测评、使用技巧、避坑指南，最适合学生视角",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-11T21:12:51.000Z"
     },
     {
       "type": "新工具上线",
       "icon": "🛠",
       "action": "第一时间做图文教程 / 录屏测评，抢首发流量（这类人少、涨粉快）",
-      "title": "虚幻引擎 5.9 发布：AI 智能体深度入驻编辑器，植被会被爆炸吹弯",
-      "url": "https://www.ithome.com/1/040/428.htm",
-      "source": "IT之家",
-      "publishedAt": "2026-12-11T06:07:09.000Z"
-    },
-    {
-      "type": "新模型",
-      "icon": "🧠",
-      "action": "做横向对比测评、使用技巧、避坑指南，最适合学生视角",
-      "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
-      "url": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
-      "source": "雷锋网",
-      "publishedAt": "2026-12-11T05:48:00.000Z"
-    },
-    {
-      "type": "开源项目",
-      "icon": "🐙",
-      "action": "做上手教程、代部署，或二次封装成小工具卖给不会折腾的人",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-11T05:00:21.000Z"
-    },
-    {
-      "type": "资本动向",
-      "icon": "💰",
-      "action": "判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感",
-      "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
-      "url": "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html",
-      "source": "雷锋网",
-      "publishedAt": "2026-12-11T03:18:00.000Z"
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "type": "新工具上线",
       "icon": "🛠",
       "action": "第一时间做图文教程 / 录屏测评，抢首发流量（这类人少、涨粉快）",
-      "title": "出口大涨！阿里国际站面向中小商家推出海三重利好",
-      "url": "https://www.leiphone.com/category/industrynews/JaGWXr3JJSXiC0rM.html",
-      "source": "雷锋网",
-      "publishedAt": "2026-12-11T03:16:00.000Z"
-    },
-    {
-      "type": "新模型",
-      "icon": "🧠",
-      "action": "做横向对比测评、使用技巧、避坑指南，最适合学生视角",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-11T02:39:54.000Z"
-    },
-    {
-      "type": "资本动向",
-      "icon": "💰",
-      "action": "判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感",
-      "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
-      "url": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
-      "source": "雷锋网",
-      "publishedAt": "2026-12-10T13:51:00.000Z"
-    },
-    {
-      "type": "商业落地",
-      "icon": "🏢",
-      "action": "写行业应用拆解，对口 B 端人群，适合接高价代做",
-      "title": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
-      "url": "http://www.geekpark.net/news/375235",
-      "source": "极客公园",
-      "publishedAt": "2026-12-10T13:03:03.000Z"
-    },
-    {
-      "type": "资本动向",
-      "icon": "💰",
-      "action": "判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10T13:00:00.000Z"
-    },
-    {
-      "type": "开源项目",
-      "icon": "🐙",
-      "action": "做上手教程、代部署，或二次封装成小工具卖给不会折腾的人",
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
       "source": "量子位",
-      "publishedAt": "2026-12-10T08:54:39.000Z"
+      "publishedAt": "2026-12-11T14:12:47.000Z"
     },
     {
       "type": "商业落地",
       "icon": "🏢",
       "action": "写行业应用拆解，对口 B 端人群，适合接高价代做",
-      "title": "蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目",
-      "url": "https://www.leiphone.com/category/industrynews/vhG3ojXWnLZ5e8TT.html",
+      "title": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+      "url": "https://www.ithome.com/1/040/757.htm",
+      "source": "IT之家",
+      "publishedAt": "2026-12-11T13:27:03.000Z"
+    },
+    {
+      "type": "新工具上线",
+      "icon": "🛠",
+      "action": "第一时间做图文教程 / 录屏测评，抢首发流量（这类人少、涨粉快）",
+      "title": "中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统",
+      "url": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
       "source": "雷锋网",
-      "publishedAt": "2026-12-10T07:11:00.000Z"
+      "publishedAt": "2026-12-11T12:22:00.000Z"
+    },
+    {
+      "type": "商业落地",
+      "icon": "🏢",
+      "action": "写行业应用拆解，对口 B 端人群，适合接高价代做",
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-11T08:31:46.000Z"
     },
     {
       "type": "政策监管",
@@ -2421,37 +2404,37 @@
   ],
   "ideas": [
     {
-      "kw": "Agent",
-      "title": "用 AI 10 分钟搞定Agent，大学生亲测"
-    },
-    {
-      "kw": "机器人",
-      "title": "机器人最新动向，对大学生意味着什么？"
-    },
-    {
-      "kw": "NVIDIA",
-      "title": "NVIDIA这波热度，普通人能怎么蹭？"
+      "kw": "GPT",
+      "title": "用 AI 10 分钟搞定GPT，大学生亲测"
     },
     {
       "kw": "OpenAI",
-      "title": "我研究了OpenAI，总结了 3 个能用上的点"
-    },
-    {
-      "kw": "Anthropic",
-      "title": "Anthropic火了，现在入场还来得及吗？"
+      "title": "OpenAI最新动向，对大学生意味着什么？"
     },
     {
       "kw": "Claude",
       "title": "Claude值不值得用？我替你先试了"
     },
     {
-      "kw": "智能体",
-      "title": "手把手教你用智能体，零基础也能上手"
+      "kw": "Anthropic",
+      "title": "Anthropic这波热度，普通人能怎么蹭？"
     },
     {
-      "kw": "融资",
-      "title": "融资最新动向，对大学生意味着什么？"
+      "kw": "DeepSeek",
+      "title": "手把手教你用DeepSeek，零基础也能上手"
+    },
+    {
+      "kw": "NVIDIA",
+      "title": "我研究了NVIDIA，总结了 3 个能用上的点"
+    },
+    {
+      "kw": "智能体",
+      "title": "智能体怎么免费用？这份攻略请收好"
+    },
+    {
+      "kw": "机器人",
+      "title": "机器人火了，现在入场还来得及吗？"
     }
   ],
-  "digest": "# AI 变现雷达简报 · 2026-12-11\n\n## 一、今日信号\n- 「机器人」热度上升 +3（当前 7 次提及）\n- 「产品」热度上升 +3（当前 3 次提及）\n- 「NVIDIA」热度上升 +2（当前 6 次提及）\n- 检测到 9 条融资 / 资本相关资讯，注意风口与钱的方向\n- GitHub 近 14 天新增 12 个高星 AI 项目，可从中找工具与选题\n\n## 二、变现机会（可直接行动）\n- [新工具上线] AI agent Instinct rolls out its own app ahead of WhatsApp removal\n  👉 第一时间做图文教程 / 录屏测评，抢首发流量（这类人少、涨粉快）\n  出处：TechCrunch AI\n- [商业落地] OpenAI 在华首家子公司“奥链”落地，布局供应链管理、软件开发等业务\n  👉 写行业应用拆解，对口 B 端人群，适合接高价代做\n  出处：IT之家\n- [新模型] 新研究：仅十分之一大型企业用先进 AI 模型做网络安全防护\n  👉 做横向对比测评、使用技巧、避坑指南，最适合学生视角\n  出处：IT之家\n- [新工具上线] 虚幻引擎 5.9 发布：AI 智能体深度入驻编辑器，植被会被爆炸吹弯\n  👉 第一时间做图文教程 / 录屏测评，抢首发流量（这类人少、涨粉快）\n  出处：IT之家\n- [新模型] 扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作\n  👉 做横向对比测评、使用技巧、避坑指南，最适合学生视角\n  出处：雷锋网\n- [开源项目] Is your son an open source AI hacker?\n  👉 做上手教程、代部署，或二次封装成小工具卖给不会折腾的人\n  出处：Hacker News\n- [资本动向] 独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿\n  👉 判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感\n  出处：雷锋网\n- [新工具上线] 出口大涨！阿里国际站面向中小商家推出海三重利好\n  👉 第一时间做图文教程 / 录屏测评，抢首发流量（这类人少、涨粉快）\n  出处：雷锋网\n\n## 三、热度关键词\n发布 (12) · Agent (10) · 机器人 (7) · NVIDIA (6) · OpenAI (5) · 英伟达 (4) · Anthropic (3) · 投资 (3) · 产品 (3) · Claude (2) · 智能体 (2) · 融资 (2)\n\n## 四、头条速览\n- 金刚光伏：签署1.59亿元高性能服务器销售合同（36氪）\n- 华正新材：拟50亿元投资建设高端电子基材及IC载板材料智能制造基地（36氪）\n- Lucid在美召回逾2.7万辆汽车，前排乘客安全气囊或无法正常展开（36氪）\n- 网约车调查显示近六成消费者优先选择特惠、拼车等，超七成人侧重选择自营平台打车（IT之家）\n- 瑞银上调美联储2027年利率预测，预计1月和3月各加息25个基点（36氪）\n- 三上真司 Unbound 开发：动作解谜冒险游戏《露芙娜：隐光夜曲》2027 年发行（IT之家）\n- 国际油价跌幅扩大至5%（36氪）\n- 把六个座位换成六个气缸，宝马 M240i 才是「理想的家」（爱范儿）\n- 关海涛回应“荣耀国内手机 W49 单周份额 13.8%”：依旧安卓第一，持续向优秀学习（IT之家）\n- 香港金管局与银联国际推出“转数快 x 银联二维码支付”服务，12 月 14 日上线（IT之家）"
+  "digest": "# AI 变现雷达简报 · 2026-12-12\n\n## 一、今日信号\n- 「GPT」热度上升 +9（当前 10 次提及）\n- 「OpenAI」热度上升 +4（当前 9 次提及）\n- 「Claude」热度上升 +3（当前 5 次提及）\n- 检测到 11 条融资 / 资本相关资讯，注意风口与钱的方向\n- GitHub 近 14 天新增 12 个高星 AI 项目，可从中找工具与选题\n\n## 二、变现机会（可直接行动）\n- [资本动向] 成都国资通过参与基金投资DeepSeek\n  👉 判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感\n  出处：36氪\n- [资本动向] OpenAI据悉计划最早于2027年初IPO\n  👉 判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感\n  出处：36氪\n- [商业落地] 消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%\n  👉 写行业应用拆解，对口 B 端人群，适合接高价代做\n  出处：IT之家\n- [资本动向] 又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上 IPO 纪录\n  👉 判断风口方向，写「这笔钱为什么投这里」的解读，建立专业感\n  出处：IT之家\n- [新模型] 刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7\n  👉 做横向对比测评、使用技巧、避坑指南，最适合学生视角\n  出处：爱范儿\n- [新模型] OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解\n  👉 做横向对比测评、使用技巧、避坑指南，最适合学生视角\n  出处：IT之家\n- [新模型] GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task\n  👉 做横向对比测评、使用技巧、避坑指南，最适合学生视角\n  出处：Hacker News\n- [新工具上线] Introducing GPT‑6.3 Astra\n  👉 第一时间做图文教程 / 录屏测评，抢首发流量（这类人少、涨粉快）\n  出处：OpenAI\n\n## 三、热度关键词\nGPT (10) · OpenAI (9) · 发布 (7) · Claude (5) · Anthropic (4) · DeepSeek (3) · 英伟达 (3) · NVIDIA (3) · 智能体 (3) · 机器人 (3) · 教育 (3) · Agent (2)\n\n## 四、头条速览\n- 成都国资通过参与基金投资DeepSeek（36氪）\n- 美股三大指数收盘涨跌不一，费城半导体指数大涨超4%（36氪）\n- 频频现身股东榜 股票型ETF成增量资金入市重要载体（36氪）\n- 小米 SU7&YU7 双车 OTA 1.20 全量推送，升级覆盖领航辅助、iPhone 数字钥匙等（IT之家）\n- OpenAI据悉计划最早于2027年初IPO（36氪）\n- 10 天内第三场：英伟达黄仁勋再赴国会，多名议员要求其再次辞职（IT之家）\n- 马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍（36氪）\n- 三星云办公系统被“跳板”攻击，数千份内部 Office 文件疑遭泄露（IT之家）\n- 港股IPO募资额有望创近五年新高 “A+H”上市公司进一步扩容（36氪）\n- 价值约 24 亿美元：Anthropic 联合创始人宣布向近 2000 万美国儿童赠股（IT之家）"
 }
